@@ -24,6 +24,7 @@
     <ProjectGuid>{0fc05e5a-61e6-4cc5-9b4a-75c1fd00e577}</ProjectGuid>
     <RootNamespace>ConsoleApplication29</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>CPP_bank_system</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
@@ -173,6 +174,9 @@
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="ConsoleApplication29.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="README.md" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

@@ -27,8 +27,8 @@ private:
 
     static short _ReadMainMenueOption()
     {
-        cout << setw(37) << left << "" << "Choose what do you want to do? [1 to 8]? ";
-        short Choice = clsInputValidate::ReadShortNumberBetween(1, 9, "Enter Number between 1 to 9? ");
+        cout << setw(37) << left << "" << "Choose what do you want to do? [1 to 10]? ";
+        short Choice = clsInputValidate::ReadShortNumberBetween(1, 10, "Enter Number between 1 to 10? ");
         return Choice;
     }
 
@@ -161,11 +161,12 @@ private:
             system("cls");
             _ShowLoginRegister();
             _GoBackToMainMenue();
+            break;
         case enMainMenueOptions::ecurrencyexchange:
             system("cls");
             clsCurrencyExchangeMainScreen::ShowCurrenciesMenue();
             _GoBackToMainMenue();
-
+            break;
 
         case enMainMenueOptions::eExit:
             system("cls");
